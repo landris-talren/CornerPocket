@@ -3,11 +3,11 @@
     "Author": "Corner Pocket",
     "Name": "Corner Pocket",
     "InternalName": "CornerPocket",
-    "AssemblyVersion": "0.3.0.0",
+    "AssemblyVersion": "0.4.0.0",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
-    "Punchline": "Walk up to a billiard table for a game of eight-ball.",
-    "Description": "Retro two-player pool with a floating Play button. Use /cpool to start, resume, or mark a venue table. Optional Stagehand support.",
+    "Punchline": "3D eight-ball and nine-ball at your local billiard table.",
+    "Description": "Orbit the table, set your spin and challenge a friend. Includes overhead view and party spectating. Use /cpool to start, resume, or mark a venue table. Optional Stagehand support.",
     "Tags": [
       "pool",
       "billiards",
@@ -15,12 +15,12 @@
       "game"
     ],
     "RepoUrl": "https://github.com/landris-talren/CornerPocket",
-    "Changelog": "The numbers, stripes and cue ball spots roll with each ball as it travels, rebounds and slows down. Hover over a stopped ball to see its number. Shot physics and multiplayer messages are unchanged.",
+    "Changelog": "Orbit the 3D table or switch overhead. Choose eight-ball or nine-ball, set draw, follow and English, change cloth and cue colors, and watch a party game before the break. All participants must update to 0.4.0.",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.3.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.3.0.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.3.0.zip",
-    "LastUpdate": 1797710525
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.4.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.4.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.4.0.zip",
+    "LastUpdate": 1797711426
   }
 ]

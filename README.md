@@ -1,6 +1,15 @@
-# Corner Pocket 0.3.0
+# Corner Pocket 0.4.0
 
-Play a rack of two-player eight-ball in FFXIV. Stand beside a Billiard Table and choose **Play Pool**. Type **/cpool** to open the game manually or mark a custom table.
+Play eight-ball or nine-ball in FFXIV. Stand beside a Billiard Table and choose **Play Pool**. Type **/cpool** to open the game manually or mark a custom table.
+
+## Camera and controls
+
+Everyone in a match needs the 0.4.0 update, including spectators. The shot format changed. Update from **/xlplugins** using the existing repository.
+
+- Hold the middle mouse button and drag to orbit and tilt the 3D table. You can also use the **Orbit** and **Tilt** sliders. **Overhead** gives you a straight-down view. **Reset view** restores the default angle.
+- Use **Appearance** to choose your cloth and cue finish. These settings are local. Enable **Start in overhead view** if you prefer.
+- Click the upper-right **SPIN** disc. Aim high for follow, low for draw, or to either side for English off the cushions. Right-click the disc to centre the tip. Spin resets between shots.
+- The view is rendered in the plugin window. The in-world furnishing is unchanged.
 
 ## Rolling balls
 
@@ -22,7 +31,7 @@ Built for Dalamud API 15. Third-party plugins are against FFXIV's rules and usin
 
 ## Take a shot
 
-The dotted line leads to the cue ball's position at impact. The **gold arrow** shows where the object ball will go. The **white arrow** shows the cue ball's carom after contact. They predict the initial directions of a centre-ball shot, before another collision or cushion. On a straight shot there is no sideways carom arrow.
+The dotted line leads to the cue ball's position at impact. The **gold arrow** shows where the object ball will go. The **white arrow** shows the cue ball's carom after contact. The arrows estimate initial directions. Spin decays in transit, and subsequent collisions and rail bounces can change the path. A centre-ball hit straight on has no sideways carom arrow.
 
 - **Pull and release**. Point in the direction of the shot. Hold the left mouse button and drag back along the cue. Release to shoot. A longer pull gives more power.
 - **Lock and shoot**. Click to lock your direction. Pull down the right-hand meter and release. Alternatively, use the horizontal slider and press **Shoot**.
@@ -41,16 +50,20 @@ The X closes the window while the match stays active. **Leave game** ends your s
 
 Choose **Practice / pass & play** to control both seats. Right-click again while unlocked to change ball-in-hand placement.
 
-First legal pot claims a group, including on the break. Hit your own group first, then sink a ball or hit a cushion. Keep shooting when you legally pot one of yours. Fouls give the other player ball in hand. Clear your group before your eight-ball shot. Sinking the eight early or while fouling loses. These are casual house rules without called pockets or spin.
+**Eight-ball**. The first legal pot claims a group, including on the break. Hit your own group first, then sink a ball or hit a cushion. Keep shooting when you legally pot one of yours. Fouls give the other player ball in hand. Clear your group before your eight-ball shot. Sinking the eight early or while fouling loses. There are no called pockets.
+
+**Nine-ball**. Hit the lowest ball first, then sink a ball or hit a rail. A legal pot lets you shoot again. Pocketing the nine legally, including by combination, wins. A foul gives ball in hand and a fouled nine returns to the table. These house rules omit push-outs and the three-foul rule.
 
 ## Play a friend
 
-Use the same build on both PCs. For internet play without a private network, form a two-person party and both open the lobby. Party messages are visible to all party members.
+Use the same build on both PCs. For internet play without a private network, form a party and have everyone open the lobby before the invitation. Party messages are visible to all party members.
 
 1. Player one chooses **Invite via party chat** and **Copy party message**, then pastes it into chat and presses Enter.
 2. Player two clicks **Join party game**, then copies, pastes and sends the acceptance the same way.
 3. Player one breaks. After **each shot**, copy, paste and send the new message for your friend to see the shot. The plugin reads party messages and never sends them automatically. Copying replaces the clipboard contents.
 4. If a message is missed, use **Copy last message** and resend. Duplicate shots are ignored. Leave and start a new game if someone changes party, changes zone, or falls out of sync.
+
+**Spectate**. Open the lobby before the invite. Choose **Watch rack** on the invitation before the first shot. Spectators see the same moves and can rotate their own camera. No outgoing messages are required. Spectating is available in party games only.
 
 For automatic shots, use **Direct multiplayer** on a trusted LAN or private VPN. On the host PC choose **Find my private addresses**, select the one reachable by the other PC, and press **Host here**. Share **Copy direct invite** privately. The second player pastes the invite into the masked box and clicks **Join invite**. The host breaks. No party messages are needed.
 
@@ -58,4 +71,4 @@ The single-use invite includes your private IP, temporary TCP port and random to
 
 ## Test status
 
-The build passed 48 automated checks. It has not been tested in a running FFXIV client.
+The build passed 68 automated checks. It has not been tested in a running FFXIV client.
