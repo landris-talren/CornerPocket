@@ -1,4 +1,17 @@
-# Corner Pocket 0.5.0
+# Corner Pocket 0.6.0
+
+## Play in an online room
+
+1. Both players update Corner Pocket through **/xlplugins**. The GitHub repository URL stays the same.
+2. Type **/cpool** or click **Rooms** next to **Play Pool** over a nearby table. Choose **The Lounge**, **Velvet Room**, **Blue Hour** or **The Loft**. Each room has six tables. The room count shows seated players out of 12.
+3. Pick **Eight-ball** or **Nine-ball** and click **Start** on an empty table. The first player breaks. Your friend chooses the same room and table and clicks **Join**. The second player automatically uses the host’s rules. If you both click Start together, the first seat determines the rules.
+4. The rack starts automatically. Shots sync without chat, a party or an invite code. Click **Leave game** and confirm to return to the room.
+
+The 24 tables are public across worlds. Any player can take an open seat. **0 / 2** means empty, **1 / 2** means waiting for an opponent, and **2 / 2** means a game is in progress. The list refreshes about every four seconds while visible. Click **Refresh** to check immediately.
+
+You can play in a room from anywhere you can open the plugin. No furnishing is needed. Changing territory or logging out ends your game. Closing the window while waiting releases your seat. During a game it hides the board. Type **/cpool** to reopen it.
+
+Choose **Other modes & settings** or type **/cpool local** for practice, appearance, table settings, party invitations or direct play.
 
 ## Play together at the same table
 
@@ -6,15 +19,15 @@
 2. Stand near the same Billiard Table in FFXIV and each click **Play Pool** above it. The first click opens a rack. The second starts the game.
 3. The first player breaks. Corner Pocket sends each shot automatically over the internet. You do not need a party, chat messages, an invite code, a shared network, a browser or a separate login.
 
-Eight-ball is the default. For nine-ball the first player can select **Nine-ball** in **/cpool** and click **Play Pool online**. The other player can just press the floating button. Both players get the first seat's rules.
+Eight-ball is the default. For nine-ball the first player can select **Nine-ball** in **/cpool local** and click **Play Pool online**. The other player can just press the floating button. Both players get the first seat's rules.
 
 Only two seats are available per table. Closing the waiting window cancels the search. After the match begins, the X hides the board and **Resume Pool** reopens it. Use **Leave game** to release the table, or walk more than 6.5 yalms away for six seconds. Waiting times out after 2½ minutes. A disconnected seat expires within 45 seconds of its last heartbeat. If someone leaves, both players can start a fresh rack.
 
 ## Online service
 
-Corner Pocket runs its own [table relay](https://corner-pocket-tables.kindheartedsong5.chatgpt.site/health). No installation or visit is needed. Online Play sends a hashed identifier based on the world, territory, house and table location or marked slot, a random session credential, game mode, turn information and moves. The plugin sends no character names, game login details or chat contents to the service. Like any internet service, the host sees network metadata including your IP. Matching uses a shared table identifier and does not verify in-game identity or proximity on the server.
+Corner Pocket runs its own [table relay](https://corner-pocket-tables.kindheartedsong5.chatgpt.site/health). No installation or visit is needed. Opening the room browser requests public seat counts, rule sets and temporary rack IDs for waiting games. Joining sends a public table number for room play. Physical tables stay out of the directory and use a hashed identifier based on the world, territory, house and table location or marked slot. Both types of online play send a random session credential, game mode, turn information and moves. The plugin sends no character names, game login details or chat contents to the service. Like any internet service, the host sees network metadata including your IP. Matching uses a shared table identifier and does not verify in-game identity or proximity on the server.
 
-The relay keeps temporary table state and the latest shot. Leaving deletes the rack. Abandoned records expire and are cleaned up on future joins. Use **/cpool** for practice or the optional modes below without the relay.
+The relay keeps temporary table state and the latest shot. Leaving deletes the rack. Abandoned records expire and are cleaned up on future joins. Use **/cpool local** for practice or the optional modes below without the relay.
 
 ## Camera and controls
 
@@ -83,4 +96,4 @@ The single-use invite includes your private IP, temporary TCP port and random to
 
 ## Test status
 
-The build passed 68 automated checks. It has not been tested in a running FFXIV client.
+Automated checks covered all 24 tables at once on a local relay and a two-client game through the live service. The interface and physical table detection still need testing inside FFXIV.

@@ -3,11 +3,11 @@
     "Author": "Corner Pocket",
     "Name": "Corner Pocket",
     "InternalName": "CornerPocket",
-    "AssemblyVersion": "0.5.0.0",
+    "AssemblyVersion": "0.6.0.0",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
-    "Punchline": "Press Play Pool at the same table to pair and sync shots online.",
-    "Description": "Two players can join one table online without chat or codes. The relay uses a hashed table ID, random seats and moves. Use /cpool for practice, local multiplayer or party spectating.",
+    "Punchline": "Browse four rooms with 24 tables or play at a nearby pool table.",
+    "Description": "Open /cpool to see live seats and join a shared eight-ball or nine-ball table. Online shots sync automatically. The service uses table IDs, random seats and moves. Use /cpool local for practice and settings.",
     "Tags": [
       "pool",
       "billiards",
@@ -15,12 +15,12 @@
       "game"
     ],
     "RepoUrl": "https://github.com/landris-talren/CornerPocket",
-    "Changelog": "Walk up to the same table and both press Play Pool. Corner Pocket now pairs two players and syncs every shot through its own service. No party, messages, addresses or codes needed. Both players need 0.5.0. Use /cpool for other modes.",
+    "Changelog": "Open /cpool or click Rooms beside Play Pool to browse four rooms and 24 public tables. Choose eight-ball or nine-ball and start a table, or join a waiting player. Both players need 0.6.0 for rooms. Nearby Play Pool still works.",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.5.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.5.0.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.5.0.zip",
-    "LastUpdate": 1797712697
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.6.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.6.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.6.0.zip",
+    "LastUpdate": 1797713878
   }
 ]
