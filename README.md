@@ -1,4 +1,17 @@
-# Corner Pocket 0.6.1
+# Corner Pocket 0.7.0
+
+**Update both players and spectators through /xlplugins.** The new physics change shot outcomes. Older clients can finish their own games and appear as older games in the directory.
+
+## See players and watch live
+
+- Open **/cpool** to browse 24 public tables. Each card shows both seats. Gold highlights the player whose turn it is. Hover over a card to read full names.
+- Click **Watch** on a full table at any point in the game. You can see the current layout and follow each shot from overhead. The live view may trail the players slightly. **Stop watching** or close the window to return without disrupting either player.
+- For a nearby furnishing, click **Table info** above it or **Nearby table** in the room browser. This opens a separate listing for that specific table. Stay nearby to keep watching.
+- The lobby starts you with a random guest alias. Edit **Display name**, click **Use character name** or pick **Random alias** before playing. The name is used for both room and walk-up games until you change it, log out or reload the plugin. Display names are unverified and may be shared by multiple people. Spectators do not publish a name or occupy a seat.
+
+## Ball motion
+
+The cue ball slides into a natural roll. Draw wears off with distance, and follow carries the cue ball forward after impact. The rails absorb more speed on hard banks. Thin cuts transfer a small sideways impulse. The guides estimate the first contact using your power and vertical spin. The camera stays overhead throughout.
 
 ## Play in an online room
 
@@ -25,7 +38,7 @@ Only two seats are available per table. Closing the waiting window cancels the s
 
 ## Online service
 
-Corner Pocket runs its own [table relay](https://corner-pocket-tables.kindheartedsong5.chatgpt.site/health). No installation or visit is needed. Opening the room browser requests public seat counts, rule sets and temporary rack IDs for waiting games. Joining sends a public table number for room play. Physical tables stay out of the directory and use a hashed identifier based on the world, territory, house and table location or marked slot. Both types of online play send a random session credential, game mode, turn information and moves. The plugin sends no character names, game login details or chat contents to the service. Like any internet service, the host sees network metadata including your IP. Matching uses a shared table identifier and does not verify in-game identity or proximity on the server.
+Corner Pocket runs its own [table relay](https://corner-pocket-tables.kindheartedsong5.chatgpt.site/health). No installation or visit is needed. Opening the room browser requests public seat counts, display names, turns, rule sets and temporary rack IDs. Joining sends a public table number for room play. Physical tables stay out of the directory and use a hashed identifier based on the world, territory, house and table location or marked slot. Both online modes send your chosen display name, a random seat credential, game mode, turn, layout and shots. Anyone with the table identifier can request the listing and watch the game. Viewers receive names, the latest shot and its starting layout. Seat credentials stay private. The plugin only shares your character name if you choose it as your display name. It sends no game login details or chat contents to the service. Like any internet service, the host sees network metadata including your IP. Matching uses a shared table identifier and does not verify in-game identity or proximity on the server.
 
 The relay keeps temporary table state and the latest shot. Leaving deletes the rack. Abandoned records expire and are cleaned up on future joins. Use **/cpool local** for practice or the optional modes below without the relay.
 
@@ -56,13 +69,13 @@ Built for Dalamud API 15. Third-party plugins are against FFXIV's rules and usin
 
 ## Take a shot
 
-The dotted line leads to the cue ball's position at impact. The **gold arrow** shows where the object ball will go. The **white arrow** shows the cue ball's carom after contact. The arrows estimate initial directions. Spin decays in transit, and subsequent collisions and rail bounces can change the path. A centre-ball hit straight on has no sideways carom arrow.
+The dotted line leads to the cue ball's position at impact. The **gold arrow** shows where the object ball will go. The **white arrow** shows the cue ball's carom after contact. The arrows estimate initial directions. Spin decays in transit, and subsequent collisions and rail bounces can change the path. A direct shot can leave a short follow or draw path depending on how much spin reaches the object ball.
 
 - **Pull and release**. Point in the direction of the shot. Hold the left mouse button and drag back along the cue. Release to shoot. A longer pull gives more power.
 - **Lock and shoot**. Click to lock your direction. Pull down the right-hand meter and release. Alternatively, use the horizontal slider and press **Shoot**.
 - Right-click to cancel the stroke or unlock aim. After a foul, place the cue ball on clear felt before aiming.
 
-The X closes the window while the match stays active. **Leave game** ends your side. Changing territory, logging out or unloading the plugin ends the session. Both players should leave before starting a fresh match.
+For seated players the X hides the window while the match stays active. **Leave game** ends your side. Changing territory, logging out or unloading the plugin ends the session. Both players should leave before starting a fresh match.
 
 ## Table detection
 
@@ -81,14 +94,14 @@ Choose **Practice / pass & play** to control both seats. Right-click again while
 
 ## Optional modes in /cpool
 
-**Party chat mode** is for groups who want spectators. For automatic two-player play, use the floating Play Pool button instead. For party mode, form a party and have everyone open **/cpool** before the invitation. Party messages are visible to all party members.
+**Party chat mode** also supports spectating via manual chat messages. For automatic two-player play, use the floating Play Pool button instead. For party mode, form a party and have everyone open **/cpool** before the invitation. Party messages are visible to all party members.
 
 1. Player one chooses **Party chat mode** and **Copy party message**, then pastes it into chat and presses Enter.
 2. Player two clicks **Join party game**, then copies, pastes and sends the acceptance the same way.
 3. Player one breaks. After **each shot**, copy, paste and send the new message for your friend to see the shot. The plugin reads party messages and never sends them automatically. Copying replaces the clipboard contents.
 4. If a message is missed, use **Copy last message** and resend. Duplicate shots are ignored. Leave and start a new game if someone changes party, changes zone, or falls out of sync.
 
-**Spectate**. Open the lobby before the invite. Choose **Watch rack** on the invitation before the first shot. Spectators see the same moves from the same overhead view. No outgoing messages are required. Spectating is available in party games only.
+**Spectate**. Open the lobby before the invite. Choose **Watch rack** on the invitation before the first shot. Spectators see the same moves from the same overhead view. No outgoing messages are required. For online rooms or walk-up games, use **Watch** in the table listing at any time.
 
 For a private connection without the relay, use **Direct multiplayer** on a trusted LAN or private VPN. On the host PC choose **Find my private addresses**, select the one reachable by the other PC, and press **Host here**. Share **Copy direct invite** privately. The second player pastes the invite into the masked box and clicks **Join invite**. The host breaks. No party messages are needed.
 
@@ -96,4 +109,4 @@ The single-use invite includes your private IP, temporary TCP port and random to
 
 ## Test status
 
-Automated checks covered the overhead layout, aim and power controls, ball motion, and two-client games on a local relay. The interface and physical table detection still need testing inside FFXIV.
+Automated checks covered names, mid-game spectating, spectator departure, two-player synchronization, shot physics and the overhead view. The in-game user interface and furnishing detection still need testing inside FFXIV.
