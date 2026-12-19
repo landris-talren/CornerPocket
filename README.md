@@ -1,6 +1,10 @@
-# Corner Pocket 0.2.0
+# Corner Pocket 0.3.0
 
 Play a rack of two-player eight-ball in FFXIV. Stand beside a Billiard Table and choose **Play Pool**. Type **/cpool** to open the game manually or mark a custom table.
+
+## Rolling balls
+
+Update Corner Pocket through **/xlplugins** using the same repository. Numbers and stripes follow the surface as each ball rolls. The cue ball has six red spots so you can follow its rotation too. When a number finishes underneath a ball, hover over the stopped ball to identify it.
 
 ## Add to Dalamud
 
@@ -54,4 +58,4 @@ The single-use invite includes your private IP, temporary TCP port and random to
 
 ## Test status
 
-The build passed 36 automated checks. It has not been tested in a running FFXIV client.
+The build passed 48 automated checks. It has not been tested in a running FFXIV client.
