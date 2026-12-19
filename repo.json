@@ -1,0 +1,26 @@
+[
+  {
+    "Author": "Corner Pocket",
+    "Name": "Corner Pocket",
+    "InternalName": "CornerPocket",
+    "AssemblyVersion": "0.2.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Punchline": "Walk up to a billiard table for a game of eight-ball.",
+    "Description": "Retro two-player pool with a floating Play button. Use /cpool to start, resume, or mark a venue table. Optional Stagehand support.",
+    "Tags": [
+      "pool",
+      "billiards",
+      "housing",
+      "game"
+    ],
+    "RepoUrl": "https://github.com/landris-talren/CornerPocket",
+    "Changelog": "Drag back and release to shoot, or lock aim and pull the vertical power meter. Gold follows the object ball. White shows the cue ball carom. Added a pocketed ball tray and red rails.",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.2.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.2.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.2.0.zip",
+    "LastUpdate": 1797709371
+  }
+]
