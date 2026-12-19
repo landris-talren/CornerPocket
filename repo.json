@@ -3,7 +3,7 @@
     "Author": "Corner Pocket",
     "Name": "Corner Pocket",
     "InternalName": "CornerPocket",
-    "AssemblyVersion": "0.6.0.0",
+    "AssemblyVersion": "0.6.1.0",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Punchline": "Browse four rooms with 24 tables or play at a nearby pool table.",
@@ -15,12 +15,12 @@
       "game"
     ],
     "RepoUrl": "https://github.com/landris-talren/CornerPocket",
-    "Changelog": "Open /cpool or click Rooms beside Play Pool to browse four rooms and 24 public tables. Choose eight-ball or nine-ball and start a table, or join a waiting player. Both players need 0.6.0 for rooms. Nearby Play Pool still works.",
+    "Changelog": "All games and previews now stay directly overhead. Removed the orbit, tilt and camera settings. Rolling ball markings, spin, aim guides and power controls remain available.",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.6.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.6.0.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.6.0.zip",
-    "LastUpdate": 1797713878
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.6.1.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.6.1.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.6.1.zip",
+    "LastUpdate": 1797714482
   }
 ]

@@ -1,4 +1,4 @@
-# Corner Pocket 0.6.0
+# Corner Pocket 0.6.1
 
 ## Play in an online room
 
@@ -29,10 +29,10 @@ Corner Pocket runs its own [table relay](https://corner-pocket-tables.kindhearte
 
 The relay keeps temporary table state and the latest shot. Leaving deletes the rack. Abandoned records expire and are cleaned up on future joins. Use **/cpool local** for practice or the optional modes below without the relay.
 
-## Camera and controls
+## Top-down controls
 
-- Hold the middle mouse button and drag to orbit and tilt the 3D table. You can also use the **Orbit** and **Tilt** sliders. **Overhead** gives you a straight-down view. **Reset view** restores the default angle.
-- Use **Appearance** to choose your cloth and cue finish. These settings are local. Enable **Start in overhead view** if you prefer.
+- The table stays directly overhead in every game and preview. Resizing the window keeps its proportions. Previous camera preferences have no effect.
+- Use **Appearance** to choose your cloth and cue finish. These settings are local.
 - Click the upper-right **SPIN** disc. Aim high for follow, low for draw, or to either side for English off the cushions. Right-click the disc to centre the tip. Spin resets between shots.
 - The view is rendered in the plugin window. The in-world furnishing is unchanged.
 
@@ -88,7 +88,7 @@ Choose **Practice / pass & play** to control both seats. Right-click again while
 3. Player one breaks. After **each shot**, copy, paste and send the new message for your friend to see the shot. The plugin reads party messages and never sends them automatically. Copying replaces the clipboard contents.
 4. If a message is missed, use **Copy last message** and resend. Duplicate shots are ignored. Leave and start a new game if someone changes party, changes zone, or falls out of sync.
 
-**Spectate**. Open the lobby before the invite. Choose **Watch rack** on the invitation before the first shot. Spectators see the same moves and can rotate their own camera. No outgoing messages are required. Spectating is available in party games only.
+**Spectate**. Open the lobby before the invite. Choose **Watch rack** on the invitation before the first shot. Spectators see the same moves from the same overhead view. No outgoing messages are required. Spectating is available in party games only.
 
 For a private connection without the relay, use **Direct multiplayer** on a trusted LAN or private VPN. On the host PC choose **Find my private addresses**, select the one reachable by the other PC, and press **Host here**. Share **Copy direct invite** privately. The second player pastes the invite into the masked box and clicks **Join invite**. The host breaks. No party messages are needed.
 
@@ -96,4 +96,4 @@ The single-use invite includes your private IP, temporary TCP port and random to
 
 ## Test status
 
-Automated checks covered all 24 tables at once on a local relay and a two-client game through the live service. The interface and physical table detection still need testing inside FFXIV.
+Automated checks covered the overhead layout, aim and power controls, ball motion, and two-client games on a local relay. The interface and physical table detection still need testing inside FFXIV.
