@@ -1,6 +1,14 @@
-# Corner Pocket 0.7.0
+# Corner Pocket 0.8.0
 
 **Update both players and spectators through /xlplugins.** The new physics change shot outcomes. Older clients can finish their own games and appear as older games in the directory.
+
+## Table and sound
+
+All six pockets have dark leather surrounds and recessed openings. A glancing ball can rebound off a rounded jaw, while a clean shot drops into the pocket. The table stays overhead.
+
+Ball contacts produce a sharp click, cushion rebounds a softer thump, and pocketed balls a hollow drop. Intensity follows impact speed and stereo position follows the ball. The original sounds are generated locally and play through the default Windows output device. They work in practice, online games and spectator mode. No extra sound files are required.
+
+Use **Sound** below the board or in **/cpool local** to change the volume. The default is 65%. Set it to zero to mute. Your preference is saved. Hiding the board suppresses new sounds.
 
 ## See players and watch live
 
@@ -11,7 +19,7 @@
 
 ## Ball motion
 
-The cue ball slides into a natural roll. Draw wears off with distance, and follow carries the cue ball forward after impact. The rails absorb more speed on hard banks. Thin cuts transfer a small sideways impulse. The guides estimate the first contact using your power and vertical spin. The camera stays overhead throughout.
+The cue ball slides into a natural roll. Draw wears off with distance and follow carries the cue ball forward after impact. Side spin affects cuts and bank angles. Simultaneous contacts share momentum on a break, and slow rolling balls hold their direction as they stop. The guides account for power, vertical spin and side spin at the first contact.
 
 ## Play in an online room
 
@@ -109,4 +117,4 @@ The single-use invite includes your private IP, temporary TCP port and random to
 
 ## Test status
 
-Automated checks covered names, mid-game spectating, spectator departure, two-player synchronization, shot physics and the overhead view. The in-game user interface and furnishing detection still need testing inside FFXIV.
+Local checks cover shot replay, pocket jaws, all six clean drops, stereo mixing, muting and the overhead view. Live relay tests cover both seats and late spectators. In-game visuals and Windows audio playback still need verification in FFXIV.
