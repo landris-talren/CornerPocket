@@ -3,7 +3,7 @@
     "Author": "Corner Pocket",
     "Name": "Corner Pocket",
     "InternalName": "CornerPocket",
-    "AssemblyVersion": "0.8.0.0",
+    "AssemblyVersion": "0.9.0.0",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Punchline": "Join a pool table or watch a live match from the first break to the last shot.",
@@ -15,12 +15,12 @@
       "game"
     ],
     "RepoUrl": "https://github.com/landris-talren/CornerPocket",
-    "Changelog": "Update both players and spectators to 0.8.0. Recessed pockets replace the gold rings. Rounded jaws can reject glancing shots. Breaks, spin transfer, rail grip and roll distance have been retuned. Stereo ball, rail and pocket sounds follow play. Adjust Sound in a rack or /cpool local, or set it to zero to mute.",
+    "Changelog": "Update both players and spectators to 0.9.0. New collision timing improves cuts, hard breaks and banks. The power curve gives finer control on soft shots. Real pool recordings replace the previous sounds. Play Pool and Resume Pool now hold still through small camera movements.",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.8.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.8.0.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.8.0.zip",
-    "LastUpdate": 1797867551
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.9.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.9.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/landris-talren/CornerPocket/main/CornerPocket-0.9.0.zip",
+    "LastUpdate": 1798074017
   }
 ]
